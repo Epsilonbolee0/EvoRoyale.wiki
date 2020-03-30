@@ -61,6 +61,8 @@
 
 ![](https://cdn.discordapp.com/attachments/693172743478444052/694282920877228145/unknown.png)
 
+![](https://cdn.discordapp.com/attachments/693172743478444052/694283051957747812/unknown.png)
+
 ### Параметры клетки
 
 * Уровень влажности
