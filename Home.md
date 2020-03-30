@@ -59,7 +59,7 @@
 * Луга
 * Смешанные леса 
 
-![](https://cdn.discordapp.com/attachments/693172743478444052/694224635126087680/unknown.png)
+![](https://cdn.discordapp.com/attachments/693172743478444052/694282920877228145/unknown.png)
 
 ### Параметры клетки
 
